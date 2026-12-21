@@ -28,6 +28,10 @@
   <a href="./skills"><ins>探索开放 Skills →</ins></a>
 </h3>
 
+<p align="center">
+  <img src="./assets/vela-acrm-hero.png" alt="Vela · ACRM — Agent-Driven CRM for Global Trade" width="100%" />
+</p>
+
 ---
 
 ## 为什么是 ACRM？

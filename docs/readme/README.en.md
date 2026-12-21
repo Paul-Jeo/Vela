@@ -27,6 +27,10 @@
   <a href="../../skills"><ins>Explore Skills →</ins></a>
 </h3>
 
+<p align="center">
+  <img src="../../assets/vela-acrm-hero.png" alt="Vela · ACRM — Agent-Driven CRM for Global Trade" width="100%" />
+</p>
+
 ---
 
 ## Why ACRM?
