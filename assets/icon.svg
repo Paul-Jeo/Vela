@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none">
+  <defs>
+    <linearGradient id="vela-bg" x1="16" y1="0" x2="16" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27292E"/>
+      <stop offset="46%" stop-color="#121316"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <linearGradient id="vela-rim" x1="16" y1="0.3" x2="16" y2="31.7" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="32%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#vela-bg)"/>
+  <rect x="0.35" y="0.35" width="31.3" height="31.3" rx="6.65" stroke="url(#vela-rim)" stroke-width="0.75"/>
+  <g transform="translate(2.56 2.56) scale(0.84)" fill="#FFFFFF">
+    <path d="M17.2 4C23.1 8.9 26.2 15.8 25.1 23.2C20.9 21.8 17.3 21.8 14.1 23.2C16.5 17.9 17.4 11.6 17.2 4Z"/>
+    <path d="M13.3 9.8C12.9 15 11.5 19.6 9.1 23.1C7.7 23.1 6.7 22.7 5.8 22.1C7.4 17.1 9.9 12.9 13.3 9.8Z" fill-opacity="0.78"/>
+    <path d="M6.6 25.7C12.3 24.1 19.4 24.1 25.4 25.7C23.7 27.4 20 28.1 16 28.1C12 28.1 8.3 27.4 6.6 25.7Z"/>
+  </g>
+</svg>
