@@ -1,0 +1,133 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "currency": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "incoterm": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "payment": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "leadTime": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "productRef": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "skuOrModel": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "spec": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "quantity": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+(\\.\\d+)?$"
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "unitPrice": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d+(\\.\\d+)?$"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "messageId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mediaId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "productRef",
+          "skuOrModel",
+          "name",
+          "spec",
+          "quantity",
+          "unit",
+          "unitPrice",
+          "quote",
+          "messageId",
+          "mediaId"
+        ]
+      }
+    },
+    "missingInfo": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "currency",
+    "incoterm",
+    "payment",
+    "leadTime",
+    "items",
+    "missingInfo",
+    "notes"
+  ]
+}

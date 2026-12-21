@@ -1,0 +1,13 @@
+{
+  "name": "Foreign Trade Starter Glossary",
+  "terms": [
+    { "zh": "工厂交货价", "en": "EXW (Ex Works)", "vi": "Giá giao tại xưởng (EXW)" },
+    { "zh": "装运港船上交货", "en": "FOB (Free On Board)", "vi": "Giao lên tàu tại cảng bốc hàng (FOB)" },
+    { "zh": "成本加保险费加运费", "en": "CIF (Cost, Insurance and Freight)", "vi": "Tiền hàng, bảo hiểm và cước phí (CIF)" },
+    { "zh": "完税后交货", "en": "DDP (Delivered Duty Paid)", "vi": "Giao hàng đã thông quan nhập khẩu (DDP)" },
+    { "zh": "电汇 30% 定金，70% 见提单副本付款", "en": "30% T/T deposit, 70% balance against copy of B/L", "vi": "Đặt cọc 30% T/T, thanh toán 70% còn lại theo bản sao vận đơn (B/L)" },
+    { "zh": "最小起订量", "en": "MOQ (Minimum Order Quantity)", "vi": "Số lượng đặt hàng tối thiểu (MOQ)" },
+    { "zh": "预计交期", "en": "Estimated Lead Time", "vi": "Thời gian giao hàng dự kiến" },
+    { "zh": "报价有效期", "en": "Quotation Validity", "vi": "Thời hạn hiệu lực báo giá" }
+  ]
+}

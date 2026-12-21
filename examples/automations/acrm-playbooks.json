@@ -1,0 +1,25 @@
+{
+  "playbooks": [
+    {
+      "id": "daily-crm-sync",
+      "name": "每日增量整理 CRM",
+      "schedule": { "kind": "daily", "localTime": "12:00", "timeZone": "Asia/Shanghai" },
+      "skills": ["vela-crm-analyst"],
+      "goal": "扫描已授权单聊中的新增消息，自动建档并提炼产品需求、目的港、商机阶段与标签建议，汇入「需要你」收件箱。"
+    },
+    {
+      "id": "silent-lead-triage",
+      "name": "工作日沉默高意向客户巡检",
+      "schedule": { "kind": "interval", "intervalMinutes": 120, "weekdaysOnly": true, "activeFrom": "09:00", "activeTo": "21:00" },
+      "skills": ["vela-followup-strategist"],
+      "goal": "筛选已报价或高意向（A/B 档）但超过 48 小时未推进的客户，起草简洁双语跟进草稿供人工确认。"
+    },
+    {
+      "id": "weekly-pipeline-digest",
+      "name": "每周五外贸管线复盘简报",
+      "schedule": { "kind": "daily", "localTime": "17:30", "timeZone": "Asia/Shanghai" },
+      "skills": ["vela-crm-analyst", "vela-quote-assistant"],
+      "goal": "汇总本周新增询盘、阶段推进、待核对报价与下周重点跟进清单。"
+    }
+  ]
+}
