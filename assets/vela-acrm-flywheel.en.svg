@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="52%" stop-color="#17153b"/>
+      <stop offset="100%" stop-color="#0c3547"/>
+    </linearGradient>
+    <linearGradient id="card-live" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="card-plan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="card-both" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.07"/>
+    </linearGradient>
+    <style>
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="455" rx="16" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <text x="28" y="40" class="t-sans" font-size="14" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">VELA · ACRM END-TO-END GLOBAL TRADE FLYWHEEL (0 → 1 → 100)</text>
+
+  <circle cx="984" cy="35" r="4.5" fill="#22c55e"/>
+  <text x="995" y="39" class="t-sans" font-size="12.5" fill="#cbd5e1">Live Now</text>
+  <circle cx="1076" cy="35" r="4.5" fill="#a78bfa"/>
+  <text x="1087" y="39" class="t-sans" font-size="12.5" fill="#cbd5e1">Roadmap</text>
+
+  <path d="M398 136 L410 136 M406 132 L412 136 L406 140 M788 136 L800 136 M796 132 L802 136 L796 140 M398 294 L410 294 M406 290 L412 294 L406 298 M788 294 L800 294 M796 290 L802 294 L796 298" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6"/>
+
+  <g transform="translate(26 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-plan)" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 00 · CONTENT</text>
+    <rect x="278" y="14" width="72" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.28" stroke="#ddd6fe" stroke-opacity="0.4"/>
+    <text x="314" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#ede9fe">Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">Content &amp; Topic Intelligence</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">Browser patrol across global social &amp; peers</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">High-converting topics, scripts &amp; creative briefs</text>
+  </g>
+
+  <g transform="translate(416 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-plan)" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 01 · ADS &amp; TRAFFIC</text>
+    <rect x="278" y="14" width="72" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.28" stroke="#ddd6fe" stroke-opacity="0.4"/>
+    <text x="314" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#ede9fe">Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">Automated Ad Diagnostics</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">Direct browser audits of Meta &amp; Google Ads</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">Attribute ad spend to verified B2B deal quality</text>
+  </g>
+
+  <g transform="translate(806 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 02 · PROSPECTING</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">Outbound Prospecting &amp; Dossier</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">7 mutually exclusive buckets &amp; 4D evidence check</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">8 hard-gate outreach &amp; +3/+7 follow-up cadence</text>
+  </g>
+
+  <g transform="translate(26 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 03 · OMNICHANNEL</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">Omnichannel Chat &amp; Global Bot</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">WhatsApp / Meta / Zalo live two-way translation</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">Always-on AI sidebar &amp; dormant lead reactivation</text>
+  </g>
+
+  <g transform="translate(416 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 04 · AI-NATIVE CRM</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">Zero-Entry Autonomous CRM</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">Watermark chat extraction anchored to quotes</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">Direct profile updates with instant 1-click undo</text>
+  </g>
+
+  <g transform="translate(806 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-both)" stroke="#38bdf8" stroke-opacity="0.48"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 05 · QUOTE &amp; LOOP</text>
+    <rect x="248" y="14" width="102" height="22" rx="11" fill="#0ea5e9" fill-opacity="0.28" stroke="#bae6fd" stroke-opacity="0.45"/>
+    <text x="299" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#e0f2fe">Live + Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="15.5" font-weight="700" fill="#ffffff">5-in-1 Docs &amp; Growth Feedback</text>
+    <text x="18" y="90" class="t-sans" font-size="12.5" fill="#cbd5e1">1-click chat-to-order &amp; 6-language 5-in-1 PDFs</text>
+    <text x="18" y="111" class="t-sans" font-size="12.5" fill="#cbd5e1">Next: shipment tracking &amp; closed-won feedback</text>
+  </g>
+
+  <g transform="translate(26 384)">
+    <rect width="1148" height="48" rx="10" fill="#0ea5e9" fill-opacity="0.14" stroke="#7dd3fc" stroke-opacity="0.5" stroke-dasharray="6 4"/>
+    <text x="20" y="29" class="t-sans" font-size="13" fill="#e0f2fe">
+      <tspan font-weight="700" fill="#ffffff">↻ Compounding Flywheel:</tspan> Verified A/B buyer profiles &amp; closed-won specs ──▶ automatically feed back into <tspan font-weight="700" fill="#ffffff">Ad Diagnostics</tspan> &amp; <tspan font-weight="700" fill="#ffffff">Content Topics</tspan>, improving ROI every cycle.
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 456" width="1200" height="456" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="52%" stop-color="#17153b"/>
+      <stop offset="100%" stop-color="#0c3547"/>
+    </linearGradient>
+    <linearGradient id="card-live" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="card-plan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="card-both" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.07"/>
+    </linearGradient>
+    <style>
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="1199" height="455" rx="16" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.14"/>
+
+  <!-- Header -->
+  <text x="28" y="40" class="t-sans" font-size="14" font-weight="700" fill="#e2e8f0" letter-spacing="0.4">VELA · ACRM 外贸全生命周期自进化飞轮（0 → 1 → 100）</text>
+
+  <!-- Legend -->
+  <circle cx="944" cy="35" r="4.5" fill="#22c55e"/>
+  <text x="955" y="39" class="t-sans" font-size="12.5" fill="#cbd5e1">已上线 Live</text>
+  <circle cx="1050" cy="35" r="4.5" fill="#a78bfa"/>
+  <text x="1061" y="39" class="t-sans" font-size="12.5" fill="#cbd5e1">规划演进 Roadmap</text>
+
+  <!-- Connectors Row 1 -->
+  <path d="M398 136 L410 136" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6"/>
+  <path d="M406 132 L412 136 L406 140" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6" fill="none"/>
+  <path d="M788 136 L800 136" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6"/>
+  <path d="M796 132 L802 136 L796 140" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6" fill="none"/>
+
+  <!-- Connectors Row 2 -->
+  <path d="M398 294 L410 294" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6"/>
+  <path d="M406 290 L412 294 L406 298" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6" fill="none"/>
+  <path d="M788 294 L800 294" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6"/>
+  <path d="M796 290 L802 294 L796 298" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="1.6" fill="none"/>
+
+  <!-- STAGE 00 -->
+  <g transform="translate(26 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-plan)" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 00 · CONTENT</text>
+    <rect x="278" y="14" width="72" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.28" stroke="#ddd6fe" stroke-opacity="0.4"/>
+    <text x="314" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#ede9fe">Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">社媒洞察与爆款选题</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">浏览器自动化巡检海外社媒与竞品主页</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">提炼高转化选题、脚本文案与素材方向</text>
+  </g>
+
+  <!-- STAGE 01 -->
+  <g transform="translate(416 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-plan)" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 01 · ADS &amp; TRAFFIC</text>
+    <rect x="278" y="14" width="72" height="22" rx="11" fill="#8b5cf6" fill-opacity="0.28" stroke="#ddd6fe" stroke-opacity="0.4"/>
+    <text x="314" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#ede9fe">Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">浏览器自动化投流诊断</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">直连 Meta / Google 广告后台自动拉数复盘</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">打通前端素材消耗与后端 B 端真实成交归因</text>
+  </g>
+
+  <!-- STAGE 02 -->
+  <g transform="translate(806 66)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 02 · PROSPECTING</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">主动获客与四维背调</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">市场研究 · 找客 7 互斥分桶 · 证据级背调</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">8 类硬门禁开发信与 +3 / +7 自动跟进</text>
+  </g>
+
+  <!-- STAGE 03 -->
+  <g transform="translate(26 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 03 · OMNICHANNEL</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">全球多渠道译聊与常驻 Bot</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">Vela Browser 同屏直连 WhatsApp / Meta / Zalo</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">双向实时译 · 沉默客户激活直入原单聊框</text>
+  </g>
+
+  <!-- STAGE 04 -->
+  <g transform="translate(416 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-live)" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 04 · AI-NATIVE CRM</text>
+    <rect x="298" y="14" width="52" height="22" rx="11" fill="#22c55e" fill-opacity="0.26" stroke="#86efac" stroke-opacity="0.45"/>
+    <text x="324" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#bbf7d0">Live</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">零录入自治 CRM 沉淀</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">按水位线读聊建档 · 商机与档位锚定原话</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">结果直达客户档案并支持一键撤销</text>
+  </g>
+
+  <!-- STAGE 05 -->
+  <g transform="translate(806 224)">
+    <rect width="368" height="140" rx="11" fill="url(#card-both)" stroke="#38bdf8" stroke-opacity="0.48"/>
+    <text x="18" y="30" class="t-mono" font-size="11" font-weight="700" fill="#93c5fd">STAGE 05 · QUOTE &amp; LOOP</text>
+    <rect x="248" y="14" width="102" height="22" rx="11" fill="#0ea5e9" fill-opacity="0.28" stroke="#bae6fd" stroke-opacity="0.45"/>
+    <text x="299" y="29" text-anchor="middle" class="t-sans" font-size="11" font-weight="700" fill="#e0f2fe">Live + Roadmap</text>
+    <text x="18" y="62" class="t-sans" font-size="16" font-weight="700" fill="#ffffff">一单五联与数据反哺飞轮</text>
+    <text x="18" y="90" class="t-sans" font-size="13" fill="#cbd5e1">聊天一键建单 · 6 语种五联单同源出 PDF</text>
+    <text x="18" y="112" class="t-sans" font-size="13" fill="#cbd5e1">未来延伸履约追踪与成单画像反哺前端</text>
+  </g>
+
+  <!-- Feedback Loop Bar -->
+  <g transform="translate(26 384)">
+    <rect width="1148" height="48" rx="10" fill="#0ea5e9" fill-opacity="0.14" stroke="#7dd3fc" stroke-opacity="0.5" stroke-dasharray="6 4"/>
+    <text x="20" y="29" class="t-sans" font-size="13.5" fill="#e0f2fe">
+      <tspan font-weight="700" fill="#ffffff">↻ 飞轮反哺闭环：</tspan>后端真实高意向商机与成单客户画像（A/B 档位 · 目的国 · 成交品规）──▶ 自动回流至前端 <tspan font-weight="700" fill="#ffffff">投流诊断</tspan> 与 <tspan font-weight="700" fill="#ffffff">社媒选题</tspan>，让每一分广告费和每一条内容越跑越准。
+    </text>
+  </g>
+</svg>
